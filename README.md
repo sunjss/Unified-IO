@@ -1,5 +1,28 @@
-GNN_Zoo is employed to construct GNN models for pre-training.
+# Preparation
+## Requirements
 
-FeatAgnosticLinearLearning is the unified input module.
+- Python 3.7+
+- PyTorch 1.10.0+
+- PyTorch Geometric 2.1.0+
 
-ClassAgnosticLinearLearning is the unified output module.
+
+## Datasets
+
+The datasets should be organized as:
+
+```
+.
+├── data
+│   └── ogb
+│   └── coauthor
+│   └── ...
+│       
+```
+
+# Getting Started
+
+- Train with command line
+
+```bash
+python train.py --testmode 'your exporting dir' --dataset 'training datasets, concatenated with **' --target 'test datasets, concatenated with **' --backbone 'GCN'
+```
